@@ -112,8 +112,15 @@
   margin: 32px 0 0;
 
   .logo {
-    height: 18px;
-  }
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 20px;
+  height: auto;
+  display: block;
+}
 
   a {
     color: var(--text-h);
